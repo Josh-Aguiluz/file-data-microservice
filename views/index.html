@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>File Metadata Microservice</title>
+    <link rel="shortcut icon" href="https://cdn.freecodecamp.org/universal/favicons/favicon.ico" type="image/x-icon" />
+
+    <link href="https://fonts.googleapis.com/css?family=VT323" rel="stylesheet" type="text/css" />
+    <link href="/public/style.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>File Metadata Analyzer</h1>
+      <form action="/api/fileanalyse" method="POST" enctype="multipart/form-data">
+        <h2>Upload a File</h2>
+        <p><code>POST /api/fileanalyse</code></p>
+        <!-- The input must have name="upfile" -->
+        <input id="upfile" type="file" name="upfile" />
+        <input type="submit" value="Analyze" />
+      </form>
+      <p>
+        When you submit a file, you will get a JSON response
+        with its <code>name</code>, <code>type</code>, and <code>size</code>.
+      </p>
+    </div>
+  </body>
+</html>
